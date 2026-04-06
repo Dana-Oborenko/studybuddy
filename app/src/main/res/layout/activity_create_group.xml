@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F7F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="StudyBuddy"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnBackToGroups"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Back to Groups"
+            android:textAllCaps="false"
+            android:backgroundTint="#C2C3FF"
+            android:textColor="#222222" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create New Group"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginTop="20dp" />
+
+        <EditText
+            android:id="@+id/etGroupName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:background="#FFFFFF"
+            android:hint="Group Name"
+            android:padding="16dp" />
+
+        <EditText
+            android:id="@+id/etGroupTopic"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFFFFF"
+            android:hint="Topic"
+            android:padding="16dp" />
+
+        <EditText
+            android:id="@+id/etWhatIsStudied"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFFFFF"
+            android:gravity="top"
+            android:hint="What is studied in this group?"
+            android:padding="16dp" />
+
+        <EditText
+            android:id="@+id/etRequiredKnowledge"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFFFFF"
+            android:gravity="top"
+            android:hint="Required knowledge for joining"
+            android:padding="16dp" />
+
+        <Button
+            android:id="@+id/btnCreateGroupForm"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="Create Group"
+            android:textAllCaps="false"
+            android:backgroundTint="#6C63FF"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
